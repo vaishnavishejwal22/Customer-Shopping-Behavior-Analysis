@@ -59,3 +59,41 @@ The findings can be found in the jupyter notebook.
 ## Author
 
 A python data analysis portfolio project.
+
+## Visualizations
+
+### Age Distribution
+![Age Distribution](visualizations/age_distribution.png)
+
+### Gender Distribution
+![Gender Distribution](visualizations/gender_distribution.png)
+
+### Product Category Distribution
+![Category Distribution](visualizations/category_distribution.png)
+
+### Average Purchase by Category
+![Average Purchase by Category](visualizations/average_purchase_by_category.png)
+
+### Seasonal Distribution
+![Seasonal Distribution](visualizations/seasonal_distribution.png)
+
+### Shopping Frequency
+![Shopping Frequency](visualizations/shopping_frequency.png)
+
+### Payment Method Distribution
+![Payment Methods](visualizations/payment_method_distribution.png)
+
+### Shipping Type Distribution
+![Shipping Type](visualizations/shipping_type_distribution.png)
+
+### Discount and Promo Code Usage
+![Discount and Promo Usage](visualizations/discount_promo_usage.png)
+
+### Subscription Analysis
+![Subscription Analysis](visualizations/subscription_analysis.png)
+
+### Category and Season Analysis
+![Category Season Heatmap](visualizations/category_season_heatmap.png)
+
+### Top 10 Purchased Items
+![Top 10 Items](visualizations/top_10_purchased_items.png)
